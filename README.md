@@ -329,6 +329,7 @@ My solutions to LeetCode problems in C++, Java and SQL.
 | [0169-majority-element](https://github.com/ayyappareddynandipati/LEETCODE/tree/main/0169-majority-element) |
 | [0179-largest-number](https://github.com/ayyappareddynandipati/LEETCODE/tree/main/0179-largest-number) |
 | [0189-rotate-array](https://github.com/ayyappareddynandipati/LEETCODE/tree/main/0189-rotate-array) |
+| [0198-house-robber](https://github.com/ayyappareddynandipati/LEETCODE/tree/master/0198-house-robber) |
 | [0204-count-primes](https://github.com/ayyappareddynandipati/LEETCODE/tree/main/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/ayyappareddynandipati/LEETCODE/tree/main/0209-minimum-size-subarray-sum) |
 | [0216-combination-sum-iii](https://github.com/ayyappareddynandipati/LEETCODE/tree/main/0216-combination-sum-iii) |
@@ -958,6 +959,7 @@ My solutions to LeetCode problems in C++, Java and SQL.
 | [0120-triangle](https://github.com/ayyappareddynandipati/LEETCODE/tree/main/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ayyappareddynandipati/LEETCODE/tree/main/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/ayyappareddynandipati/LEETCODE/tree/main/0152-maximum-product-subarray) |
+| [0198-house-robber](https://github.com/ayyappareddynandipati/LEETCODE/tree/master/0198-house-robber) |
 | [0264-ugly-number-ii](https://github.com/ayyappareddynandipati/LEETCODE/tree/main/0264-ugly-number-ii) |
 | [0279-perfect-squares](https://github.com/ayyappareddynandipati/LEETCODE/tree/main/0279-perfect-squares) |
 | [0338-counting-bits](https://github.com/ayyappareddynandipati/LEETCODE/tree/main/0338-counting-bits) |
