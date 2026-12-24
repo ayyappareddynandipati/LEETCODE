@@ -6,6 +6,12 @@ My solutions to LeetCode problems in C++, Java and SQL.
 - Solutions are added automatically by LeetHub when I solve a problem.
 - The list below groups the problems by topic.
 
+550 problems solved, counted in December 2026: 458 have a C++ solution, 63 Java and 57 SQL. Some have more than one. A few problems have two folders, because LeetHub changed how it names them.
+
+**How to run:** most files hold only the `Solution` class or the query, not a full program. Open the problem on LeetCode, choose the language and paste the code.
+
+**License:** [MIT](LICENSE). It covers my solutions only, not the problem statements.
+
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## Math
